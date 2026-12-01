@@ -5306,5 +5306,39 @@
     },
     "reason": "Fixed pref dividend for 1H 2026, same record date as BSPB 19.17. tbank has no BSPBP page. [dohod; investfuture.ru status approved]",
     "resolved_at": "2026-10-31"
+  },
+  {
+    "ticker": "T",
+    "registry_close": "2026-01-08",
+    "action": "ignore",
+    "match": {
+      "source": "skill_fill_dohod"
+    },
+    "reason": "Dohod lists 3.6 RUB after the split. The issuer confirmed 36 RUB before the split. [t-technologies.ru/ar2025t-technologies/]",
+    "verified_at": "2026-12-01"
+  },
+  {
+    "ticker": "SAGO",
+    "registry_close": "2026-11-30",
+    "action": "augment",
+    "add": {
+      "amount": 0.42,
+      "currency": "RUB",
+      "source": "manual_disclosure"
+    },
+    "reason": "Issuer and Smart-Lab confirm 0.42 RUB for ordinary shares. Missing from T-Bank. [e-disclosure.ru/portal/event.aspx?eventid=VZyFzK6Ub0qO08Tr2pYV9A-B-B]",
+    "resolved_at": "2026-12-01"
+  },
+  {
+    "ticker": "SAGOP",
+    "registry_close": "2026-11-30",
+    "action": "augment",
+    "add": {
+      "amount": 0.42,
+      "currency": "RUB",
+      "source": "manual_disclosure"
+    },
+    "reason": "Issuer and Smart-Lab confirm 0.42 RUB for preferred shares. Missing from T-Bank. [e-disclosure.ru/portal/event.aspx?eventid=VZyFzK6Ub0qO08Tr2pYV9A-B-B]",
+    "resolved_at": "2026-12-01"
   }
 ]
